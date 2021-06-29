@@ -48,21 +48,10 @@ In this image we can find severals folders
 ![Aop](https://github.com/kAgotsi/codingame/blob/main/images/exception-handling.png) 
 I use AOP paradigm to intercept exception and log input, output.
 
-
 ### UML diagrams
 
 ![user diagram class](https://github.com/kAgotsi/codingame/blob/main/images/class%20diagrams.png)
 User diagram class
-
-Pour génerer une version de mise en production, executer `npm run build`
-> Cette commande va génerer les sources minifiées et _uglyfiées_ de l'application dans le dossier **dist**, ce qui permet d'obtenir les meilleures performances et les plus petites tailles de bundle. L'application est alors prête à être déployée.
-
-### Ajouter une page
-
-
-### Ajouter un·e composant/fonction
-
-Pour tout·e composant/fonction réutilisable, le créer dans _src/shared/components/_ ou _src/shared/functions_, réaliser l'export, puis l'importer dans le fichier où l'on veut l'utiliser. Une fois importé, il peut être librement utilisé dans le fichier.
 
 ## Demo
 
@@ -70,4 +59,4 @@ Please find demo
 
 ## Run
 
-You must open project with IntelloJ Idea and run [main application](https://github.com/kAgotsi/codingame/blob/main/src/main/java/com/atos/airfrance/codingame/CodingameApplication.java)
+You must open project with IntelliJ Idea and run [main application](https://github.com/kAgotsi/codingame/blob/main/src/main/java/com/atos/airfrance/codingame/CodingameApplication.java)
