@@ -1,6 +1,6 @@
 # Codingame Atos contest 
 
-1. [**Development**](#development)
+1. [**Development**](#Development)
     - [Tools and environment](#tools-and-environment)
     - [Architecture](#architecture)
     - [UML diagramsl](#uml-diagrams)
@@ -8,9 +8,9 @@
     - [Run](#run)
 
 
-## Development
+# Development
 
-### Tools and development environment 
+## Tools and development environment 
 
 This application requires the installation of several tools to run locally  :
 * **Git** (version >= 2.32.0)
@@ -29,22 +29,9 @@ This application requires the installation of several tools to run locally  :
 * **MongoDb Atlas** (version >= 2.5.2) database engine
 
 
+### Architecture
 
-Par convention, nous développons sous **VSCode**, avec plusieurs ***extensions*** :
-- ***Prettier*** pour formater le code suivant une méthodologie propre et précise
-- ***ESLint*** pour linter notre code javascript
-- ***GitLens*** qui peut s'avérer utile pour savoir quand le code a été créé/modifié, pour quelles raisons...
 
-### Récupérer l'application
-
-Après le clone, installer les *modules* :
-```bash
-cd TO52-Project/frontend
-npm install
-```
-En cas de problème lors du `npm install`, supprimez le dossier node_modules et le fichier package-lock.json, puis relancez `npm install`
-
-Les outils et dépendances étant installés, le lancement de l'application est maintenant possible.
 
 
 ### Lancement en local
