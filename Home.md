@@ -59,11 +59,11 @@ Please find demo here
 * for rest api : https://youtu.be/MGtwMQQ4txY
 * for logs : https://youtu.be/xOPd_HqjwXw
 * Curl request for all test have done in video
-> curl --location --request GET 'http://localhost:8080/api/users/1' (get details for existing user with id=1)
-> curl --location --request GET 'http://localhost:8080/api/users/1222' (get details for non existing user with id=122)
-> curl --location --request POST 'http://localhost:8080/api/users/?lastName=AGOTSI&firstName=Komi&email=ssss@ss.com&password=ssss&age=19&gender&country=france' (create a new user)
-> curl --location --request POST 'http://localhost:8080/api/users/?lastName=DURAND&firstName=Komi&email=ssss@ss.com&password=&age=20&gender=&country=France' (create a new user with blank field)
-> curl --location --request POST 'http://localhost:8080/api/users/?lastName=AGOTSI&firstName=Komi&email=ssss@ss.com&password=ssss&age=12&gender&country=Germany' (create a new user with validation)
+- curl --location --request GET 'http://localhost:8080/api/users/1' (get details for existing user with id=1)
+- curl --location --request GET 'http://localhost:8080/api/users/1222' (get details for non existing user with id=122)
+- curl --location --request POST 'http://localhost:8080/api/users/?lastName=AGOTSI&firstName=Komi&email=ssss@ss.com&password=ssss&age=19&gender&country=france' (create a new user)
+- curl --location --request POST 'http://localhost:8080/api/users/?lastName=DURAND&firstName=Komi&email=ssss@ss.com&password=&age=20&gender=&country=France' (create a new user with blank field)
+- curl --location --request POST 'http://localhost:8080/api/users/?lastName=AGOTSI&firstName=Komi&email=ssss@ss.com&password=ssss&age=12&gender&country=Germany' (create a new user with validation)
 
 ## Run
 
