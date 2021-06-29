@@ -31,7 +31,7 @@ This application requires the installation of several tools to run locally  :
 
 ### Architecture
 
-
+![project structure](https://github.com/kAgotsi/codingame/blob/main/images/project-structure.png)
 
 
 ### Lancement en local
