@@ -55,7 +55,9 @@ User diagram class
 
 ## Demo
 
-Please find demo 
+Please find demo here
+* for rest api : https://youtu.be/MGtwMQQ4txY
+* for logs : https://youtu.be/xOPd_HqjwXw
 
 ## Run
 
