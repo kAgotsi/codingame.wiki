@@ -37,10 +37,10 @@ This application requires the installation of several tools to run locally  :
 In this image we can find severals folders
 * logs : contain logs
 * aspects: contains AOP programming paradigm class used to logs and handle exceptions
-* entities : contain entities
+* entities : contains entities
 * controllers : contains controllers
-* services : contain business class
-* repositories : contain Data access class
+* services : contains business class
+* repositories : contains Data access class
 * test : contains all test class
 
 2. AOP programming
