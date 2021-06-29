@@ -33,6 +33,15 @@ This application requires the installation of several tools to run locally  :
 
 ![project structure](https://github.com/kAgotsi/codingame/blob/main/images/project-structure.png)
 
+In this image we can find severals folder
+* logs : contain logs
+* aspects: contains AOP programming paradigm class use to logs and handle exceptions
+* entities : contain entities
+* controllers : contains controllers
+* services : contain business class
+* repositories : contain Data access class
+* test : contains all test class
+
 
 ### Lancement en local
 
