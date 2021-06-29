@@ -31,24 +31,28 @@ This application requires the installation of several tools to run locally  :
 
 ### Architecture
 
+1. Project
 ![project structure](https://github.com/kAgotsi/codingame/blob/main/images/project-structure.png)
 
-In this image we can find severals folder
+In this image we can find severals folders
 * logs : contain logs
-* aspects: contains AOP programming paradigm class use to logs and handle exceptions
+* aspects: contains AOP programming paradigm class used to logs and handle exceptions
 * entities : contain entities
 * controllers : contains controllers
 * services : contain business class
 * repositories : contain Data access class
 * test : contains all test class
 
+2. AOP programming
 
-### Lancement en local
+![Aop](https://github.com/kAgotsi/codingame/blob/main/images/exception-handling.png) 
+I use AOP paradigm to intercept exception and log input, output.
 
-Pour lancer une version de développement du site en local, exécuter `npm start` ou `npm run start`. 
-L'application se lancera à l'adresse [http://localhost:3000](http://localhost:3000) dans le navigateur. La page se rechargera s'il y a des modifications.
-> Cette commande lance `react-scripts start` défini d'après le **package.json**, qui nous permet de servir notre application à des fins de développement.
 
+### UML diagrams
+
+![user diagram class](https://github.com/kAgotsi/codingame/blob/main/images/class%20diagrams.png)
+User diagram class
 
 Pour génerer une version de mise en production, executer `npm run build`
 > Cette commande va génerer les sources minifiées et _uglyfiées_ de l'application dans le dossier **dist**, ce qui permet d'obtenir les meilleures performances et les plus petites tailles de bundle. L'application est alors prête à être déployée.
@@ -60,28 +64,10 @@ Pour génerer une version de mise en production, executer `npm run build`
 
 Pour tout·e composant/fonction réutilisable, le créer dans _src/shared/components/_ ou _src/shared/functions_, réaliser l'export, puis l'importer dans le fichier où l'on veut l'utiliser. Une fois importé, il peut être librement utilisé dans le fichier.
 
-## Test
+## Demo
 
-Pour tester l'application, lancez `npm test`.
-> Launches the test runner in the interactive watch mode.<br /> See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Please find demo 
 
-## Déploiement
+## Run
 
-[En apprendre plus sur le déploiement](https://facebook.github.io/create-react-app/docs/deployment)
-
-## Ressources et tutos
-
-- React, _pour en apprendre plus sur le fonctionnement et la façon de coder en react_
-    - [React documentation](https://fr.reactjs.org/)
-    - [React App](https://create-react-app.dev/)
-    - [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started)
-    - [Code Splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-    - [Making a Progressive Web App](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-    - [Analysing the Bundle Size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-    - [Advanced configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-- Material, _pour les composants et la mise en page_
-    - [Material UI](https://material-ui.com/)
-- Tutorial, _pour apprendre à coder un frontend React et le déployer_
-    - [Udemy React-Django Full Stack](https://www.udemy.com/course/react-django-full-stack/)
-- Troubleshooting
-    - [`npm run build` fails to minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+You must open project with IntelloJ Idea and run [main application](https://github.com/kAgotsi/codingame/blob/main/src/main/java/com/atos/airfrance/codingame/CodingameApplication.java)
