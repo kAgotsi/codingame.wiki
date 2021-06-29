@@ -1,10 +1,10 @@
 # Codingame Atos contest 
 
 1. [**Development**](#Development)
-    - [Tools and environment](#tools-and-environment)
+    - [Tools and development  environment](#tools-and-environment)
     - [Architecture](#architecture)
     - [UML diagramsl](#uml-diagrams)
-    - [Test](#test)
+    - [Demo](#demo)
     - [Run](#run)
 
 
