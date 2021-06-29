@@ -17,9 +17,18 @@ This application requires the installation of several tools to run locally  :
 * **Maven** 
 * **IntelliJ IDEA** 
 * **Spring boot** (version >= 2.5.2) and his dependencies
- - spring-boot-starter-data-rest :enable rest services
- - spring-boot-starter-data-rest :enable rest services
- - spring-boot-starter-data-rest :enable rest services
+ - spring-boot-starter-data-rest :enables rest services
+ - spring-boot-starter-data-mongodb :enables connection to mongoldb
+ - spring-boot-starter-validation :enables model(entity fields) validation
+ - spring-boot-starter-test:enables test features
+* **aspectjweaver** (version >= 2.5.2) enables AOP programming
+* **mockito-core** (version >= 2.5.2) enables mock
+* **junit-jupiter-engine** (version >= 2.5.2) enables Junit because spring 2.32 doesn't provide some Junit 5 features
+* **lombok** (version >= 2.5.2) to reduces code boiler
+* **postman** (version >= 2.5.2) for test
+* **MongoDb Atlas** (version >= 2.5.2) database engine
+
+
 
 Par convention, nous développons sous **VSCode**, avec plusieurs ***extensions*** :
 - ***Prettier*** pour formater le code suivant une méthodologie propre et précise
